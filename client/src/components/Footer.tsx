@@ -18,7 +18,7 @@ export function Footer() {
       { icon: Github, href: "https://github.com", label: "GitHub" },
       { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
       { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
-      { icon: Mail, href: "mailto:hello@chrisdesign.com", label: "Email" },
+      { icon: Mail, href: "mailto:hello@alexiadesign.com", label: "Email" },
     ],
   };
 
@@ -28,10 +28,10 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           <div>
             <h3 className="text-2xl font-bold mb-4">
-              Chris<span className="text-primary">Design</span>
+              Alexia<span className="text-primary">Design</span>
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Crafting exceptional digital experiences through thoughtful design and innovative solutions by Chris.
+              Creative nail design by Alexia.
             </p>
           </div>
 
@@ -74,7 +74,7 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-          <p>© {currentYear} Chris Design. All rights reserved.</p>
+          <p>© {currentYear} Alexia Design. All rights reserved.</p>
         </div>
       </div>
     </footer>

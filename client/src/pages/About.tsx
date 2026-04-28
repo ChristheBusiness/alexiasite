@@ -8,15 +8,15 @@ export default function About() {
     /*"Figma",
     "Adobe XD",
     "Sketch",*/
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
+    "Custom Nail Art",
+    "Gel & Acrylic Systems",
+    "Precision Shaping",
     /*"Framer Motion",
     "Webflow",
     "WordPress",*/
-    "UI/UX Design",
-    "Brand Strategy",
-    "Design Systems",
+    "Nail Health & Care",
+    "Detailed Hand-Painted Designs",
+    "Trend-Based Styles",
   ];
 
   /*const experience = [
@@ -41,45 +41,45 @@ export default function About() {
   ];*/
 
   const stats = [
-    { icon: Briefcase, value: "1", label: "Projects Completed" },
-    { icon: Users, value: "1", label: "Happy Client" },
+    { icon: Briefcase, value: "145", label: "Projects Completed" },
+    { icon: Users, value: "145", label: "Happy Clients" },
     /*{ icon: Award, value: "25+", label: "Awards Won" },*/
   ];
 
   const approach = [
     {
       number: "01",
-      title: "Discovery",
-      description: "Deep dive into your brand, goals, and target audience to understand the full picture.",
+      title: "Consultation",
+      description: "We talk about your style, preferences, and the look you want to achieve.",
     },
     {
       number: "02",
-      title: "Strategy",
-      description: "Develop a comprehensive plan that aligns design decisions with business objectives.",
+      title: "Design Planning",
+      description: "We choose colors, shapes, and designs that match your vibe.",
     },
     {
       number: "03",
-      title: "Design",
-      description: "Create stunning visuals and intuitive interfaces that engage and convert.",
+      title: "Nail Preparation",
+      description: "Careful prep for healthy, long-lasting results.",
     },
     {
       number: "04",
-      title: "Develop",
-      description: "Build responsive, performant websites using cutting-edge technologies.",
+      title: "Application",
+      description: "I create your custom set with precision, creativity, and attention to detail.",
     },
     {
       number: "05",
-      title: "Launch",
-      description: "Deploy with confidence and provide ongoing support to ensure continued success.",
+      title: "Final Look",
+      description: "Polished, perfected, and ready to shine.",
     },
   ];
 
   return (
     <>
       <SEO
-        title="About Chris - Web Designer & Developer"
-        description="Meet Chris, a web designer and developer with over 5 years of experience creating exceptional digital experiences. Learn about my journey, design approach, and commitment to crafting beautiful, user-centric websites."
-        keywords="about chris design, web designer bio, design experience, UI/UX portfolio, chris web developer"
+        title="AAbout Alexia – Nail Artist & Nail Studio"
+        description="Meet Alexia, a passionate nail artist creating custom, high-quality nail designs. Discover my journey, style, and commitment to beautiful, long-lasting nails that help you express your unique vibe."
+        keywords="alexia nail artist, nail studio, custom nail designs, gel nails, acrylic nails, nail art, manicure services, nail technician bio, nail portfolio, nail salon"
       />
       <div className="min-h-screen pt-20 md:pt-24">
         <section className="py-16 md:py-24">
@@ -90,17 +90,17 @@ export default function About() {
                   About Me
                 </Badge>
                 <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-                  Designing the Future,
+                  Crafting nail art, 
                   <br />
-                  <span className="text-primary">One Pixel at a Time</span>
+                  <span className="text-primary">one brushstroke at a time</span>
                 </h1>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Hi, I'm a passionate website designer and developer. I believe great design is invisible—it just works.
+                    Hi, I’m Alexia, a passionate nail artist. I believe great nails speak for themselves—they just feel right.
                   </p>
                   <p>
-                    My journey began with a simple curiosity about how things work on the web. That curiosity evolved into a
-                    deep passion for crafting beautiful, functional websites that help businesses thrive in the digital age.
+                    My journey began with a simple curiosity for beauty and detail. That curiosity grew into a true passion for
+                    creating beautiful, long-lasting nail designs that help you feel confident and express your style.
                   </p>
                   {/*<p>
                     When I'm not designing, you'll find me exploring the latest design trends, contributing to open-source
@@ -112,14 +112,14 @@ export default function About() {
               <div className="relative">
                 <div className="aspect-square rounded-xl overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&h=800&fit=crop"
-                    alt="Designer workspace"
+                    src="/Mabout.png"
+                    alt="Alexia - Nail Artist"
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="absolute -bottom-6 -right-6 bg-primary text-primary-foreground p-6 rounded-xl shadow-lg">
-                  <p className="text-4xl font-bold">12+</p>
-                  <p className="text-sm">Months Of Experience</p>
+                  <p className="text-4xl font-bold">3+</p>
+                  <p className="text-sm">Years Of Experience</p>
                 </div>
               </div>
             </div>
@@ -128,7 +128,7 @@ export default function About() {
 
         <section className="py-16 md:py-24 bg-accent/30">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
               {stats.map((stat, index) => (
                 <Card key={stat.label} className="p-8 text-center hover-elevate" data-testid={`card-stat-${index}`}>
                   <stat.icon className="w-12 h-12 text-primary mx-auto mb-4" />
@@ -173,7 +173,7 @@ export default function About() {
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="max-w-3xl mb-12">
               <h2 className="text-3xl md:text-5xl font-bold mb-4">Skills & Expertise</h2>
-              <p className="text-muted-foreground text-lg">Tools and technologies I work with</p>
+              <p className="text-muted-foreground text-lg">What I specialize in</p>
             </div>
 
             <div className="flex flex-wrap gap-3">
@@ -192,7 +192,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24">
+        <section className="py-16 md:py-24 bg-purplebgaccent/30">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="max-w-3xl mb-12">
               <h2 className="text-3xl md:text-5xl font-bold mb-4">My Approach</h2>

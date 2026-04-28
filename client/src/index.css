@@ -34,6 +34,8 @@
   --muted-foreground: 245 6% 42%;
   --accent: 245 12% 92%;
   --accent-foreground: 245 12% 24%;
+  --purplebgaccent: 245 70% 65%;
+  --purplebgaccent-foreground: 245 85% 15%;
   --destructive: 0 84% 42%;
   --destructive-foreground: 0 84% 98%;
   --input: 0 0% 70%;
@@ -118,6 +120,8 @@
   --muted-foreground: 245 6% 70%;
   --accent: 245 10% 20%;
   --accent-foreground: 245 10% 85%;
+  --purplebgaccent: 245 85% 32%;
+  --purplebgaccent-foreground: 245 85% 88%;
   --destructive: 0 84% 28%;
   --destructive-foreground: 0 84% 97%;
   --input: 0 0% 35%;

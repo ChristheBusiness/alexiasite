@@ -46,6 +46,10 @@ export default {
           foreground: "hsl(var(--accent-foreground) / <alpha-value>)",
           border: "var(--accent-border)",
         },
+        purplebgaccent: {
+          DEFAULT: "hsl(var(--purplebgaccent) / <alpha-value>)",
+          foreground: "hsl(var(--purplebgaccent-foreground) / <alpha-value>)",
+        },
         destructive: {
           DEFAULT: "hsl(var(--destructive) / <alpha-value>)",
           foreground: "hsl(var(--destructive-foreground) / <alpha-value>)",

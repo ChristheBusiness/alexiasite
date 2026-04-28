@@ -32,45 +32,45 @@ export default function Services() {
     },*/
     {
       icon: Code,
-      title: "Web Development",
+      title: "Nail Services",
       description:
-        "Building fast, responsive, and scalable websites using modern technologies and best practices.",
+        "Custom nail sets designed to match your style, mood, and personality with precision and care.",
       features: [
-        "Custom website development",
-        "E-commerce solutions",
-        "CMS integration",
-        "Performance optimization",
-        "Ongoing maintenance",
+        "Gel manicure",
+        "Acrylic extensions",
+        "Nail art & custom designs",
+        "Shape & length styling",
+        "Nail prep & cuticle care",
       ],
-      price: "Starting at €150",
+      price: "Starting at €30",
     },
     {
       icon: Rocket,
-      title: "Brand Identity",
+      title: "Signature Sets",
       description:
-        "Crafting cohesive visual systems that tell your story and resonate with your target audience.",
+        "Elevated nail designs with extra detail, creativity, and long-lasting perfection for a more polished look.",
       features: [
-        "Logo design",
-        "Brand guidelines",
-        "Color palette & typography",
-        "Business card & collateral",
-        "Social media assets",
+        "Detailed nail art",
+        "French / modern styles",
+        "Ombre & gradient designs",
+        "3D accents & embellishments",
+        "Premium finish & shaping",
       ],
-      price: "Starting at €100",
+      price: "Starting at €45",
     },
     {
       icon: Search,
-      title: "SEO Optimization",
+      title: "Luxury Nail Art",
       description:
-        "Improving your website's visibility and ranking on search engines to drive organic traffic.",
+        "High-end, fully custom nail designs with intricate artwork and premium techniques for standout results.",
       features: [
-        "Technical SEO audit",
-        "On-page optimization",
-        "Keyword research",
-        "Content strategy",
-        "Performance tracking",
+        "Full custom nail art sets",
+        "Advanced designs & detailing",
+        "Hand-painted artwork",
+        "Chrome, gems & 3D effects",
+        "Long-lasting professional finish",
       ],
-      price: "Starting at €50",
+      price: "Starting at €60",
     },
     /*{
       icon: Smartphone,
@@ -105,44 +105,44 @@ export default function Services() {
   const process = [
     {
       number: "01",
-      title: "Discovery Call",
+      title: "Consultation",
       description:
-        "We'll start with a conversation to understand your goals, challenges, and vision for the project.",
-      duration: "1 hour",
+        "WWe talk about your style, inspiration, and the nail look you want. We’ll decide colors, shape, and design together.",
+      duration: "30–60 min",
     },
     {
       number: "02",
-      title: "Proposal & Agreement",
+      title: "Booking & Confirmation",
       description:
-        "Receive a detailed proposal outlining scope, timeline, and investment. Upon approval, we'll sign the agreement.",
-      duration: "1-2 days",
+        "Once we choose your set, we confirm your appointment time and nail service details.",
+      duration: "5 min",
     },
     {
       number: "03",
-      title: "Research & Strategy",
+      title: "Nail Prep",
       description:
-        "Deep dive into your industry, competitors, and target audience to inform our design decisions.",
-      duration: "1-2 days",
+        "I prep your nails with care — shaping, cuticle work, and base preparation for a clean foundation.",
+      duration: "30 min",
     },
     {
       number: "04",
-      title: "Design & Development",
+      title: "Design & Application",
       description:
-        "Bringing your vision to life with iterative design and development, with regular check-ins for feedback.",
-      duration: "3-7 days",
+        "Your custom nails come to life with precise application and detailed nail art.",
+      duration: "1-2 hours",
     },
     {
       number: "05",
-      title: "Testing & Refinement",
+      title: "Finishing & Perfecting",
       description:
-        "Thorough testing across devices and browsers, making refinements based on feedback and analytics.",
-      duration: "1 week",
+        "Final touches for a smooth, polished, long-lasting result you’ll love.",
+      duration: "15 min",
     },
     {
       number: "06",
-      title: "Launch & Support",
+      title: "Aftercare & Maintenance",
       description:
-        "Going live with your project and providing ongoing support to ensure everything runs smoothly.",
+        "I’ll give you simple aftercare tips to keep your nails looking fresh for as long as possible.",
       duration: "Ongoing",
     },
   ];
@@ -162,10 +162,10 @@ export default function Services() {
                 Services
               </Badge>
               <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-                Services That Drive <span className="text-primary">Success</span>
+                Nail <span className="text-primary">Services</span>
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Comprehensive solutions tailored to your unique needs, from initial concept to final launch and beyond.
+                Personalized nail services designed for you, from consultation to final flawless set.
               </p>
             </div>
 
@@ -199,7 +199,7 @@ export default function Services() {
           </div>
         </section>
 
-        <section className="py-16 md:py-24 bg-accent/30">
+        <section className="py-16 md:py-24 bg-purplebgaccent/30">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="max-w-3xl mb-12">
               <h2 className="text-3xl md:text-5xl font-bold mb-4">How I Work</h2>
@@ -208,7 +208,7 @@ export default function Services() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {process.map((step, index) => (
-                <Card key={step.number} className="hover-elevate" data-testid={`card-process-${index}`}>
+                <Card key={step.number} className="hover-elevate bg-text-primary" data-testid={`card-process-${index}`}>
                   <CardContent className="p-6">
                     <div className="flex items-start justify-between mb-4">
                       <div className="text-5xl font-bold text-primary/20">{step.number}</div>

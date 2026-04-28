@@ -11,94 +11,93 @@ export default function Portfolio() {
   const [filter, setFilter] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
 
-  const categories = ["all", "E-Commerce", "SaaS", "Portfolio", "Corporate", "Mobile"];
+  const categories = ["all", "French", "Nail Art", "Long Nails", "Bold Sets", "Short Nails"];
 
   const projects = [
     {
       id: 1,
-      title: "E-Commerce Reimagined",
-      category: "E-Commerce",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
-      description: "Complete redesign of an online fashion retailer, resulting in 150% increase in conversions",
-      tech: ["React", "Shopify", "Tailwind"],
+      title: "Water Waves",
+      category: ["Bold Sets", "Short Nails"],
+      image: "/p1.png",
+      description: "",
       link: "https://www.youtube.com/",
     },
-    /*{
+    {
       id: 2,
-      title: "FinTech Dashboard",
-      category: "SaaS",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
-      description: "Intuitive analytics platform for modern financial advisors",
-      tech: ["Vue.js", "D3.js", "Node.js"],
+      title: "Flying Pigeon",
+      category: ["Nail Art", "Short Nails"],
+      image: "/p2.jpg",
+      description: "",
       link: "#",
     },
     {
       id: 3,
-      title: "Creative Portfolio",
-      category: "Portfolio",
-      image: "https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=600&fit=crop",
-      description: "Minimalist portfolio showcasing photography and visual arts",
-      tech: ["Next.js", "Framer Motion", "Sanity"],
+      title: "Dark Goo",
+      category: ["Bold Sets", "Long Nails"],
+      image: "/p3.png",
+      description: "",
       link: "#",
     },
     {
       id: 4,
-      title: "Corporate Website",
-      category: "Corporate",
-      image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop",
-      description: "Professional website for a global consulting firm",
-      tech: ["WordPress", "GSAP", "PHP"],
+      title: "Zebra Stripes",
+      category: ["Bold Sets", "Long Nails"],
+      image: "/p4.jpg",
+      description: "",
       link: "#",
     },
     {
       id: 5,
-      title: "Fitness App",
-      category: "Mobile",
-      image: "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=800&h=600&fit=crop",
-      description: "Mobile-first design for a workout tracking application",
-      tech: ["React Native", "Firebase", "Redux"],
+      title: "Red Stars",
+      category: ["Short Nails", "Nail Art"],
+      image: "/p5.jpg",
+      description: "",
       link: "#",
     },
     {
       id: 6,
-      title: "Restaurant Booking",
-      category: "E-Commerce",
-      image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop",
-      description: "Seamless reservation system for upscale dining establishments",
-      tech: ["Angular", "Node.js", "MongoDB"],
+      title: "Red Stripes",
+      category: ["Nail Art", "Bold Sets", "Short Nails"],
+      image: "/p6.jpg",
+      description: "",
       link: "#",
     },
     {
       id: 7,
-      title: "Project Management Tool",
-      category: "SaaS",
-      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop",
-      description: "Collaborative platform for remote teams",
-      tech: ["React", "TypeScript", "PostgreSQL"],
+      title: "Blueyes",
+      category: ["French", "Nail Art", "Bold Sets", "Long Nails"],
+      image: "/p7.jpg",
+      description: "",
       link: "#",
     },
     {
       id: 8,
-      title: "Photography Showcase",
-      category: "Portfolio",
-      image: "https://images.unsplash.com/photo-1542744094-3a31f272c490?w=800&h=600&fit=crop",
-      description: "Elegant gallery for a professional photographer",
-      tech: ["Webflow", "JavaScript", "Lightbox"],
+      title: "Greece Tangerines",
+      category: ["Bold Sets", "Nail Art", "Long Nails"],
+      image: "/p8.jpg",
+      description: "",
+      link: "#",
+    },
+        {
+      id: 9,
+      title: "Sunflower Showcase",
+      category: ["Nail Art", "Bold Sets", "Long Nails"],
+      image: "/p9.jpg",
+      description: "",
       link: "#",
     },
     {
-      id: 9,
-      title: "Healthcare Platform",
-      category: "Corporate",
-      image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop",
-      description: "Patient portal for a modern medical practice",
-      tech: ["Vue.js", "Laravel", "MySQL"],
+      id: 10,
+      title: "French Flowers",
+      category: ["French", "Nail Art", "Long Nails"],
+      image: "/p11.jpg",
+      description: "",
       link: "#",
-    },*/
+    },
   ];
 
   const filteredProjects = projects.filter((project) => {
-    const matchesCategory = filter === "all" || project.category === filter;
+    const matchesCategory = filter === "all" || project.category.includes(filter);
     const matchesSearch =
       searchQuery === "" ||
       project.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -124,7 +123,7 @@ export default function Portfolio() {
                 Featured <span className="text-primary">Projects</span>
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                A curated selection of my best work, showcasing diverse solutions for various industries and challenges.
+                A curated selection of my best work.
               </p>
             </div>
 
@@ -184,19 +183,12 @@ export default function Portfolio() {
                     </div>
                     <CardContent className="p-6">
                       <Badge variant="secondary" className="mb-3" data-testid={`badge-category-${project.id}`}>
-                        {project.category}
+                        {project.category[0]}
                       </Badge>
                       <h3 className="text-xl font-bold mb-2" data-testid={`text-title-${project.id}`}>
                         {project.title}
                       </h3>
                       <p className="text-muted-foreground text-sm mb-4 leading-relaxed">{project.description}</p>
-                      <div className="flex flex-wrap gap-2">
-                        {project.tech.map((tech) => (
-                          <Badge key={tech} variant="outline" className="text-xs" data-testid={`badge-tech-${tech}`}>
-                            {tech}
-                          </Badge>
-                        ))}
-                      </div>
                     </CardContent>
                   </Card>
                 ))

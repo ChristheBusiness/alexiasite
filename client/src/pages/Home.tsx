@@ -19,23 +19,23 @@ export default function Home() {
   const projects = [
     {
       id: 1,
-      title: "E-Commerce Reimagined",
-      category: "E-Commerce",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
-      description: "A bold new vision for online shopping",
+      title: "Blueyes",
+      category: "French",
+      image: "/p7.jpg",
+      description: "",
     },
     {
       id: 2,
-      title: "FinTech Dashboard",
-      category: "SaaS",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+      title: "Zebra Stripes",
+      category: "Bold Sets",
+      image: "/p4.jpg",
       description: "Data visualization meets elegant design",
     },
     {
       id: 3,
-      title: "Creative Portfolio",
-      category: "Portfolio",
-      image: "https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=600&fit=crop",
+      title: "Flying Pigeon",
+      category: "Nail Art",
+      image: "/p2.jpg",
       description: "Showcasing art with minimal distraction",
     },
   ];
@@ -115,12 +115,12 @@ export default function Home() {
       <div className="min-h-screen">
         <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
           <div
-            className="absolute inset-0 bg-gradient-to-br from-primary/5 via-background to-primary/10"
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
-              backgroundImage:
-                "radial-gradient(circle at 20% 50%, hsla(245, 80%, 58%, 0.08) 0%, transparent 50%), radial-gradient(circle at 80% 80%, hsla(245, 80%, 58%, 0.06) 0%, transparent 50%)",
+              backgroundImage: "url('/mainbg.png')",
             }}
           />
+          <div className="absolute inset-0 bg-background/30 dark:bg-background/70" />
 
           <motion.div
             className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10"
@@ -140,16 +140,16 @@ export default function Home() {
                 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight leading-tight"
                 variants={itemVariants}
               >
-                Crafting Digital
+                Your vibe. 
                 <br />
-                <span className="text-primary">Experiences</span>
+                <span className="text-primary">Your nails.</span>
               </motion.h1>
 
               <motion.p 
                 className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed"
                 variants={itemVariants}
               >
-                Transforming ideas into stunning, user-centric websites that drive results and leave lasting impressions.
+                Turning your ideas into flawless, custom nail art that elevates your look and leaves a lasting impression.
               </motion.p>
 
               <motion.div 
@@ -261,7 +261,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="py-20 md:py-32 bg-accent/30">
+       {/* <section className="py-20 md:py-32 bg-accent/30">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-5xl font-bold mb-4">What I Do</h2>
@@ -327,12 +327,12 @@ export default function Home() {
           </div>
         </section>*/}
 
-        <section className="py-20 md:py-32 bg-gradient-to-br from-primary/10 via-background to-primary/5">
+        <section className="py-20 md:py-32 bg-purplebgaccent/30 from-primary/10 via-background to-primary/5">
           <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
             <Zap className="w-16 h-16 text-primary mx-auto mb-6" />
-            <h2 className="text-3xl md:text-5xl font-bold mb-6">Ready to Elevate Your Brand?</h2>
+            <h2 className="text-3xl md:text-5xl font-bold mb-6">Ready to Elevate your Nails?</h2>
             <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
-              Let's collaborate to create something extraordinary that resonates with your audience and drives real results.
+              Come in and let’s make your nails shine.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" asChild className="text-base px-8" data-testid="button-cta-start">

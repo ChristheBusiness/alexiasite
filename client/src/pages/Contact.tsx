@@ -42,8 +42,8 @@ export default function Contact() {
     {
       icon: Mail,
       title: "Email",
-      value: "businessmihaicristian@gmail.com",
-      link: "mailto:hello@chrisdesign.com",
+      value: "nails@example.com",
+      link: "mailto:hello@alexiadesign.com",
     },
     {
       icon: MapPin,
@@ -77,7 +77,7 @@ export default function Contact() {
                 Let's Create Something <span className="text-primary">Amazing</span>
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Have a project in mind? I'd love to hear about it. Fill out the form below or reach out directly.
+                Got a nail idea in mind? I’d love to hear it. Book below or reach out directly.
               </p>
             </div>
 

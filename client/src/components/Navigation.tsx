@@ -46,7 +46,7 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href="/" data-testid="link-home" className="text-xl md:text-2xl font-bold tracking-tight hover-elevate px-2 py-1 rounded-md -ml-2">
-            <span className="text-primary">Chris</span>Design<span className="text-primary">.</span>
+            <span className="text-primary">Alexia</span>Design<span className="text-primary">.</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-8">
